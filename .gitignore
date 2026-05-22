@@ -1,0 +1,144 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Aegis Generated Disclosures
+Backend/Director_Disclosure/Output_Disclosures/
+*.docx
+venv/
+
+# Python
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+.coverage
+.coverage.*
+.cache
+.pytest_cache
+.pytest_cache/
+.pytest_cache_*
+.nox
+.nox/
+.tox
+.tox/
+.eggs
+.eggs/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+*.manifest
+*.spec
+
+pip-log.txt
+pip-delete-this-directory.txt
+htmlcov/
+.pytest_cache/
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Test files
+test_sharepoint_connection.py
+
+# Local runtime data and generated uploads
+/public/
+Backend/aegis_backend/public/chatbot_docs/
+Backend/aegis_backend/public/ai_assistant_mom/
+Backend/aegis_backend/public/Directors\ Discloser\ Output/
+Backend/aegis_backend/server.log
+Backend/aegis_backend/uploads/
+Backend/aegis_backend/director_images/
+
+# Local SQLite/runtime database files not needed for production deploys
+/chatbot_minutes.db
+Backend/aegis_backend/chatbot_minutes.db
+*.db
+*.db-wal
+*.db-shm
+*.db-journal
+*.sqlite
+
+# Remote / Development copies and specific junk
+*_remote.*
+Task Tracker.md
+files_updated.md
+src.zip
+*.pdf
+*.zip
+
+# Test files and dev scripts
+test_*.py
+**/test_*.py
+mock_*.py
+**/mock_*.py
+e2e_*.py
+**/e2e_*.py
+comprehensive_test.py
+test_prompt.json
+scripts/test_*.py
+*sample*
+*.ipynb
+check_*.py
+**/check_*.py
+debug_*.py
+**/debug_*.py
+list_*.py
+**/list_*.py
+*migration*.py
+inspect_columns.py
+
+# Local runtime data and project tracking
+*.zip
+*.pdf
+Task Tracker.md
+files_updated.md
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Editor directories and files
+.vscode
+.idea
+.DS_Store
+Thumbs.db
+*/venv
